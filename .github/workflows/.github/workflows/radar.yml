@@ -1,0 +1,17 @@
+name: Radar Motorista Floripa
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 13 * * *'
+
+jobs:
+  radar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Confirmar agendamento
+        run: |
+          echo "Radar Motorista Grande Floripa"
+          echo "Automacao iniciada"
+          date -u
